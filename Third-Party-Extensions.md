@@ -68,7 +68,7 @@ __If you write an extension, please add it to this list.__
     - [caret](http://facelessuser.github.io/pymdown-extensions/extensions/caret/) Add support for `insert` and `superscript` tags. Syntax is built around `^`.
     - [critic](http://facelessuser.github.io/pymdown-extensions/extensions/critic/) Accept, reject, or view (view is very limited) CriticMarkup syntax.
     - [emoji](http://facelessuser.github.io/pymdown-extensions/extensions/emoji/) Add support for inserting emojis (or html linked to either images on a CDN or local) via `:shortnames:`.  Supports Gemoji short name index, and emojione out of the box.
-    - [escapeall](http://facelessuser.github.io/pymdown-extensions/extensions/escapeall/) Changes escape ('\`) so that it escapes everything so you don't have to remember what it escapes (especially if an extension appends escapes).
+    - [escapeall](http://facelessuser.github.io/pymdown-extensions/extensions/escapeall/) Changes escape (`\`) so that it escapes everything so you don't have to remember what it escapes (especially if an extension appends escapes).
     - [extra](http://facelessuser.github.io/pymdown-extensions/extensions/extra/) Alternative extra module that replaces `fenced_code` with `superfences` and `smart_strong` with `betterem`.
     - [extrarawhtml](http://facelessuser.github.io/pymdown-extensions/extensions/extrarawhtml/) A wrapper that splits out raw HTML parser from Python Markdown's extra module.  Great if you don't want to enable all of extra.
     - [github](http://facelessuser.github.io/pymdown-extensions/extensions/github/) A convenience extension that loads up a specific set of extensions to give a GFM feel.
