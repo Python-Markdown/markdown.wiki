@@ -77,8 +77,8 @@ __If you write an extension, please add it to this list.__
     - [pathconverter](http://facelessuser.github.io/pymdown-extensions/extensions/pathconverter/) Provides absolute or relative path conversions for relative links.
     - [plainhtml](http://facelessuser.github.io/pymdown-extensions/extensions/plainhtml/) Strip out id, style, class attributes and/or comments to get a stripped down HTML output.
     - [progressbar](http://facelessuser.github.io/pymdown-extensions/extensions/progressbar/) Adds syntax for adding progress bars.
-    - [smartsymbols](http://facelessuser.github.io/pymdown-extensions/extensions/smartsymbols/) Adds a number of shorthand notation for selected symbols. |
+    - [smartsymbols](http://facelessuser.github.io/pymdown-extensions/extensions/smartsymbols/) Adds a number of shorthand notation for selected symbols.
     - [superfences](http://facelessuser.github.io/pymdown-extensions/extensions/superfences/) Nested fences and flow charts and sequence diagrams (additional JS libraries required for charts and diagrams).
-    - [tasklist](http://facelessuser.github.io/pymdown-extensions/extensions/tasklist/) Adds tasklist support. |
+    - [tasklist](http://facelessuser.github.io/pymdown-extensions/extensions/tasklist/) Adds tasklist support.
     - [tilde](http://facelessuser.github.io/pymdown-extensions/extensions/tilde/) Insert `del` and `subscript` tags.  Syntax is built around `~`.
     - [inlinehilite](http://facelessuser.github.io/pymdown-extensions/extensions/inlinehilite/) Like CodeHilite, but for inline code blocks.
