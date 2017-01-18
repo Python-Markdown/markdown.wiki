@@ -27,7 +27,7 @@ __If you write an extension, please add it to this list.__
 * [MarkdownBlankLine](https://github.com/ribalba/markdown.blankline) ([PyPI](https://pypi.python.org/pypi/MarkdownBlankLine/)) A markdown extension that enables you to add blank lines
 * [MarkdownHighlight](https://github.com/ribalba/markdown.highlight) ([PyPI](https://pypi.python.org/pypi/MarkdownHighlight/)) Use "???something???" to create `<mark>something</mark>`
 * [markdown-tweetable](https://github.com/max-arnold/markdown-tweetable) ([PyPI](https://pypi.python.org/pypi/markdown-tweetable/)) Embed tweetable quotes into your blog posts
-* [mdx_unimoji](https://github.com/kernc/mdx_unimoji) replaces common text smileys (like `;)`) with their Unicode emoji emoticons (😉) that on some platforms automagically render in nice colors (:wink:; provided a suitable font is available).
+* [mdx_unimoji](https://github.com/kernc/mdx_unimoji) replaces common text smileys (like `;)`) with their Unicode emoji emoticons () that on some platforms automagically render in nice colors (:wink:; provided a suitable font is available).
 * [markdown-magic](https://github.com/RadhikaG/markdown-magic) ([PyPI](https://pypi.python.org/pypi/markdown-magic)) Autocreates memes and finds the best-fitting gifs for your posts using Markdown.
 
 ## URL conversion
@@ -58,6 +58,8 @@ __If you write an extension, please add it to this list.__
 * [sections](https://github.com/jessedhillon/mdx_sections) Embeds document in a hierarchy of `div` tags derived from the levels of headings. (Superseded by `outline`.)
 * [pinyin_markdown](https://github.com/bcaller/pinyin_markdown)
 ([PyPI](https://pypi.python.org/pypi/pinyin_markdown/0.8.1)) Type Chinese pinyin with tone numbers (pin1yin1), and have them converted to beautiful accented pīnyīn.
+* [markdown-i18n](https://github.com/gisce/markdown-i18n) i18n extension for Python Markdown
+* [markdown-blockdiag](https://github.com/gisce/markdown-blockdiag) [Blockdiag](http://blockdiag.com/en/blockdiag/index.html) extension for Python Markdown
 
 ## Bundles
 * [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) ([PyPI](https://pypi.python.org/pypi/pymdown-extensions)): A collection of Python Markdown extensions.  Mix and match what you like.
