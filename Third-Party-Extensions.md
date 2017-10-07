@@ -41,7 +41,7 @@ __If you write an extension, please add it to this list.__
 * [smartypants](https://bitbucket.org/jeunice/mdx_smartypants) Typographic Characters etc.
 * [markdown-typografix](http://code.google.com/p/markdown-typografix/)  Typographic Characters etc.
 * [mdx_titlecase](https://github.com/kdeldycke/mdx_titlecase) Apply proper casing to all titles.
-* [figureAltCaption](https://github.com/jdittrich/figureAltCaption) – Generates a Figure Caption for each Image which stands alone in a paragraph based on it’s alt-Text – like [pandoc’s handling of images/figures](http://pandoc.org/README.html#extension-implicit_figures)
+* [figureAltCaption](https://github.com/jdittrich/figureAltCaption) – Generates a Figure Caption for each Image which stands alone in a paragraph based on its alt-Text – like [pandoc’s handling of images/figures](http://pandoc.org/README.html#extension-implicit_figures)
 * [markdown-downheader](http://code.google.com/p/markdown-downheader/)
 * [mdx_downheader](https://github.com/cprieto/mdx_downheader) [(PyPI)](https://pypi.python.org/pypi/markdown-downheader) Downgrade HTML headers, for example, transforms h1 headers to h2
 * [outline](https://github.com/aleray/mdx_outline) ([PyPI](http://pypi.python.org/pypi/mdx_outline)) Wrap Document in `<section>` tags based on a hierarchy of header tags.
