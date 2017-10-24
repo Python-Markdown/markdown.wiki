@@ -11,6 +11,7 @@ __If you write an extension, please add it to this list.__
 * [markdown-simplechem](https://github.com/dmishin/markdown-simplechem) Smart formatter for chemical equations, eliminating need for special markup in most cases. Automatically detects when number is subscript or not.
 
 ## Additional Tags
+* [DjangoStaticTag](https://bitbucket.org/melvinkcx/markdown-extension-django-static-image) Convert image tag source to {% 'static' <your_source> %} 
 * [Icons](https://github.com/MadLittleMods/markdown-icons) Easily display icon fonts in markdown: `&icon-html5;`
 * [Superscript](https://github.com/jambonrose/markdown_superscript_extension) ([PyPI](https://pypi.python.org/pypi/MarkdownSuperscript)) Superscripts text between `^` symbols
 * [Subscript](https://github.com/jambonrose/markdown_subscript_extension) ([PyPI](https://pypi.python.org/pypi/MarkdownSubscript)) Subscripts text between `~` symbols
