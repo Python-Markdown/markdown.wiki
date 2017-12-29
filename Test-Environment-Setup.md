@@ -9,7 +9,7 @@ Installing Multiple Python Versions
 
 The simplest way to install multiple Python versions is from the the [Deadsnakes PPA]. From the command line run the following commands:
 
-    $ sudo add-apt-repository ppa:fkrull/deadsnakes
+    $ sudo add-apt-repository ppa:deadsnakes
     $ sudo apt-get update
     $ sudo apt-get install python3.1 python3.2 python3.3
 
@@ -24,7 +24,7 @@ Now, typing `pythonX.X` on the command line will run Python version X.X:
 
 Yes, it is that easy. Skip down to the "[Installing the Testing Tools][tt]" section to continue.
 
-[Deadsnakes PPA]: https://launchpad.net/~fkrull/+archive/ubuntu/deadsnakes
+[Deadsnakes PPA]: https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa
 [tt]: #installing-the-testing-tools
 
 ### The Hard Way
