@@ -17,7 +17,7 @@ __If you write an extension, please add it to this list.__
 * [Subscript](https://github.com/jambonrose/markdown_subscript_extension) ([PyPI](https://pypi.python.org/pypi/MarkdownSubscript)) Subscripts text between `~` symbols
 * [cite](https://github.com/aleray/mdx_cite) ([PyPI](http://pypi.python.org/pypi/mdx_cite)) Adds support for the `<cite>` tag.
 * [del_ins](https://github.com/aleray/mdx_del_ins) ([PyPI](http://pypi.python.org/pypi/mdx_del_ins)) Add support for `<del>` and `<ins>` tags.
-* [markdown-emdash](https://github.com/czue/markdown-emdash) ([PyPI](https://pypi.python.org/pypi/markdown-emdash/) Replace all triple dashes (`---`) with em-dashes (`&mdash;`)
+* [markdown-emdash](https://github.com/czue/markdown-emdash) ([PyPI](https://pypi.python.org/pypi/markdown-emdash/)) Replace all triple dashes (`---`) with em-dashes (`&mdash;`)
 * [PyEmbed](http://pyembed.github.io/usage/markdown/) ([PyPI](http://pypi.python.org/pypi/pyembed-markdown)) Simple content embedding using oEmbed.
 * [python-markdown-qrcode](https://github.com/airtonix/python-markdown-qrcode) encodes strings between `[-[` and `]-]` as QR codes and embeds those.
 * [semanticwikilinks](https://github.com/aleray/mdx_semanticwikilinks) ([PyPI](http://pypi.python.org/pypi/mdx_semanticwikilinks)) Add support for semantic (wiki)links (RDFa).
