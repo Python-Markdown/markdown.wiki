@@ -2,7 +2,7 @@
 
 In addition to providing a number of built-in extensions, Python-Markdown provides an application programming interface (API) which allows anyone to write their own extensions to alter the existing behavior and/or add new behavior. As the [API Documentation] can be a little overwhelming when starting out, the following tutorial will step you through the process of getting a simple extension working, then adding more features to it. Various steps will be repeated in different ways to demonstrate various parts of the API. 
 
-[API Documentation]: https://pythonhosted.org/Markdown/extensions/api.html
+[API Documentation]: https://python-markdown.github.io/extensions/api/
 
 First, we need to establish the syntax we will be implementing. Rather than re-implement any existing Markdown syntax, lets create some different syntax that is not typical of Markdown. In fact, we'll implement  a subset of the inline syntax used by the [txt2tags] markup language. The syntax looks like this:
 
