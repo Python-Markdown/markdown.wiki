@@ -63,6 +63,7 @@ __If you write an extension, please add it to this list.__
 ([PyPI](https://pypi.python.org/pypi/pinyin_markdown/0.8.1)) Type Chinese pinyin with tone numbers (pin1yin1), and have them converted to beautiful accented pīnyīn.
 * [markdown-i18n](https://github.com/gisce/markdown-i18n) i18n extension for Python Markdown
 * [markdown-blockdiag](https://github.com/gisce/markdown-blockdiag) [Blockdiag](http://blockdiag.com/en/blockdiag/index.html) extension for Python Markdown
+* [markdown-aafigure](https://github.com/mbarkhau/markdown-aafigure) [aafigure](http://aafigure.readthedocs.io/en/latest/) extension for Python Markdown
 * [doctor_leipzig](https://github.com/parryc/doctor_leipzig) ([PyPI](https://pypi.python.org/pypi?name=doctor_leipzig&version=1.1&:action=display)) extension for adding Leipzig/interlinear glosses
 * [mdx_truly_sane_lists](https://github.com/radude/mdx_truly_sane_lists) ([PyPI](https://pypi.python.org/pypi/mdx-truly-sane-lists)) makes lists truly sane. Custom indents for nested lists and fix for messy linebreaks and paragraphs between lists.
 
