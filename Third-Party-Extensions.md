@@ -21,6 +21,7 @@ __If you write an extension, please add it to this list.__
 * [PyEmbed](http://pyembed.github.io/usage/markdown/) ([PyPI](http://pypi.python.org/pypi/pyembed-markdown)) Simple content embedding using oEmbed.
 * [python-markdown-qrcode](https://github.com/airtonix/python-markdown-qrcode) encodes strings between `[-[` and `]-]` as QR codes and embeds those.
 * [semanticwikilinks](https://github.com/aleray/mdx_semanticwikilinks) ([PyPI](http://pypi.python.org/pypi/mdx_semanticwikilinks)) Add support for semantic (wiki)links (RDFa).
+* [mdx_wikilink_plus](https://github.com/neurobin/mdx_wikilink_plus) ([PyPI](https://pypi.org/project/mdx-wikilink-plus/)) Converts wikilinks (`[[wikilink]]`) to relative links. Absolute links are kept as is (with an automatic label made from the file path part in the URL if label is not given explicitly)
 * [semanticdata](https://github.com/aleray/mdx_semanticdata) ([PyPI](http://pypi.python.org/pypi/mdx_semanticdata)) Add support for semantic data (RDFa).
 * [Grid Tables](https://github.com/smartboyathome/Markdown-GridTables/) Adds grid table support (as seen in reStructuredText) to Markdown.
 * [mkdcomments](https://github.com/ryneeverett/python-markdown-comments) Removes triple-dashed html comments (`<!---comment-->`) in preprocessing.
@@ -56,7 +57,8 @@ __If you write an extension, please add it to this list.__
 * [python-markdown-full-yaml-metadata](https://github.com/cryptomaniac512/python-markdown-full-yaml-metadata) Use YAML meta data with all YAML features
 * [plantuml-markdown](https://github.com/mikitex70/plantuml-markdown) Adds the possibility to integrate [PlantUML diagrams](http://plantuml.sourceforge.net)
 * [Markdown-Include](https://github.com/cmacmackin/markdown-include) 
-([PyPI](https://pypi.python.org/pypi/markdown-include)) Provides syntax which will include the contents of other files in the document, similarly to the ``\include{}`` command in LaTeX.
+([PyPI](https://pypi.python.org/pypi/markdown-include)) Provides syntax which will include the contents of other files 
+* [mdx_include](https://github.com/neurobin/mdx_include) ([PyPI](https://pypi.org/project/mdx-include/)) Provides syntax to include local or remote files at arbitrary positions.
 * [MD-Environ](https://github.com/cmacmackin/md-environ) 
 ([PyPI](https://pypi.python.org/pypi/md-environ)) Provides syntax which allows environment variables to be inserted into the text.
 * [sections](https://github.com/jessedhillon/mdx_sections) Embeds document in a hierarchy of `div` tags derived from the levels of headings. (Superseded by `outline`.)
@@ -66,6 +68,7 @@ __If you write an extension, please add it to this list.__
 * [markdown-blockdiag](https://github.com/gisce/markdown-blockdiag) [Blockdiag](http://blockdiag.com/en/blockdiag/index.html) extension for Python Markdown
 * [markdown-aafigure](https://github.com/mbarkhau/markdown-aafigure) [aafigure](http://aafigure.readthedocs.io/en/latest/) extension for Python Markdown
 * [doctor_leipzig](https://github.com/parryc/doctor_leipzig) ([PyPI](https://pypi.python.org/pypi?name=doctor_leipzig&version=1.1&:action=display)) extension for adding Leipzig/interlinear glosses
+* [mdx_truly_sane_lists](https://github.com/radude/mdx_truly_sane_lists) ([PyPI](https://pypi.python.org/pypi/mdx-truly-sane-lists)) makes lists truly sane. Custom indents for nested lists and fix for messy linebreaks and paragraphs between lists.
 * [mdx_truly_sane_lists](https://github.com/radude/mdx_truly_sane_lists) ([PyPI](https://pypi.python.org/pypi/mdx-truly-sane-lists)) makes lists truly sane. Custom indents for nested lists and fix for messy linebreaks and paragraphs between lists.
 
 ## Bundles
