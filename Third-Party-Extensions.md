@@ -59,6 +59,7 @@ __If you write an extension, please add it to this list.__
 * [Markdown-Include](https://github.com/cmacmackin/markdown-include) 
 ([PyPI](https://pypi.python.org/pypi/markdown-include)) Provides syntax which will include the contents of other files 
 * [mdx_include](https://github.com/neurobin/mdx_include) ([PyPI](https://pypi.org/project/mdx-include/)) Provides syntax to include local or remote files at arbitrary positions.
+* [mdx_spantables](https://github.com/Griffon26/mdx_spantables) Provides spanned table columns and rows.
 * [MD-Environ](https://github.com/cmacmackin/md-environ) 
 ([PyPI](https://pypi.python.org/pypi/md-environ)) Provides syntax which allows environment variables to be inserted into the text.
 * [sections](https://github.com/jessedhillon/mdx_sections) Embeds document in a hierarchy of `div` tags derived from the levels of headings. (Superseded by `outline`.)
@@ -68,7 +69,6 @@ __If you write an extension, please add it to this list.__
 * [markdown-blockdiag](https://github.com/gisce/markdown-blockdiag) [Blockdiag](http://blockdiag.com/en/blockdiag/index.html) extension for Python Markdown
 * [markdown-aafigure](https://github.com/mbarkhau/markdown-aafigure) [aafigure](http://aafigure.readthedocs.io/en/latest/) extension for Python Markdown
 * [doctor_leipzig](https://github.com/parryc/doctor_leipzig) ([PyPI](https://pypi.python.org/pypi?name=doctor_leipzig&version=1.1&:action=display)) extension for adding Leipzig/interlinear glosses
-* [mdx_truly_sane_lists](https://github.com/radude/mdx_truly_sane_lists) ([PyPI](https://pypi.python.org/pypi/mdx-truly-sane-lists)) makes lists truly sane. Custom indents for nested lists and fix for messy linebreaks and paragraphs between lists.
 * [mdx_truly_sane_lists](https://github.com/radude/mdx_truly_sane_lists) ([PyPI](https://pypi.python.org/pypi/mdx-truly-sane-lists)) makes lists truly sane. Custom indents for nested lists and fix for messy linebreaks and paragraphs between lists.
 
 ## Bundles
