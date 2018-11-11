@@ -70,6 +70,7 @@ __If you write an extension, please add it to this list.__
 * [markdown-aafigure](https://github.com/mbarkhau/markdown-aafigure) [aafigure](http://aafigure.readthedocs.io/en/latest/) extension for Python Markdown
 * [doctor_leipzig](https://github.com/parryc/doctor_leipzig) ([PyPI](https://pypi.python.org/pypi?name=doctor_leipzig&version=1.1&:action=display)) extension for adding Leipzig/interlinear glosses
 * [mdx_truly_sane_lists](https://github.com/radude/mdx_truly_sane_lists) ([PyPI](https://pypi.python.org/pypi/mdx-truly-sane-lists)) makes lists truly sane. Custom indents for nested lists and fix for messy linebreaks and paragraphs between lists.
+* [markdown-headdown](https://github.com/SaschaCowley/Markdown-Headdown) ([PyPI](https://pypi.org/project/markdown-headdown)) Demote headings by a customisable number of levels.
 
 ## Bundles
 * [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) ([PyPI](https://pypi.python.org/pypi/pymdown-extensions)): A collection of Python Markdown extensions.  Mix and match what you like.
