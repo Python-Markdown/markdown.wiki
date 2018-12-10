@@ -59,7 +59,8 @@ __If you write an extension, please add it to this list.__
 * [Markdown-Include](https://github.com/cmacmackin/markdown-include) 
 ([PyPI](https://pypi.python.org/pypi/markdown-include)) Provides syntax which will include the contents of other files 
 * [mdx_include](https://github.com/neurobin/mdx_include) ([PyPI](https://pypi.org/project/mdx-include/)) Provides syntax to include local or remote files at arbitrary positions.
-* [mdx_spantables](https://github.com/Griffon26/mdx_spantables) Provides spanned table columns and rows.
+* [Table cell and row spans](https://github.com/Neepawa/cell_row_span) Provides spanned cells and columns in tables. Works with Python Markdown versions 2.6 and 3 under both Python 2 and Python 3.
+* [mdx_spantables](https://github.com/Griffon26/mdx_spantables) Provides spanned table columns and rows. Works with Python Markdown 2.6; fails with ImportError on Python Markdown 3.
 * [MD-Environ](https://github.com/cmacmackin/md-environ) 
 ([PyPI](https://pypi.python.org/pypi/md-environ)) Provides syntax which allows environment variables to be inserted into the text.
 * [sections](https://github.com/jessedhillon/mdx_sections) Embeds document in a hierarchy of `div` tags derived from the levels of headings. (Superseded by `outline`.)
