@@ -72,6 +72,10 @@ __If you write an extension, please add it to this list.__
 * [doctor_leipzig](https://github.com/parryc/doctor_leipzig) ([PyPI](https://pypi.python.org/pypi?name=doctor_leipzig&version=1.1&:action=display)) extension for adding Leipzig/interlinear glosses
 * [mdx_truly_sane_lists](https://github.com/radude/mdx_truly_sane_lists) ([PyPI](https://pypi.python.org/pypi/mdx-truly-sane-lists)) makes lists truly sane. Custom indents for nested lists and fix for messy linebreaks and paragraphs between lists.
 * [markdown-headdown](https://github.com/SaschaCowley/Markdown-Headdown) ([PyPI](https://pypi.org/project/markdown-headdown)) Demote headings by a customisable number of levels.
+* [markdown-cjk-spacing](https://github.com/EloiseSeverin/markdown_cjk_spacing)
+  Insert a space between Chinese / Japanese / Korean and English words, to display beautifully.
+* [markdown-markup-emoji](https://github.com/EloiseSeverin/markdown_markup_emoji)
+  Markup of Emoji in the markdown document.
 
 ## Bundles
 * [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) ([PyPI](https://pypi.python.org/pypi/pymdown-extensions)): A collection of Python Markdown extensions.  Mix and match what you like.
