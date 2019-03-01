@@ -33,6 +33,7 @@ __If you write an extension, please add it to this list.__
 * [mdx_unimoji](https://github.com/kernc/mdx_unimoji) replaces common text smileys (like `;)`) with their Unicode emoji emoticons () that on some platforms automagically render in nice colors (:wink:; provided a suitable font is available).
 * [markdown-magic](https://github.com/RadhikaG/markdown-magic) ([PyPI](https://pypi.python.org/pypi/markdown-magic)) Autocreates memes and finds the best-fitting gifs for your posts using Markdown.
 * [mdx-google-map](https://github.com/tictocs/markdown-google-map) ([PyPI](https://pypi.python.org/pypi/mdx-google-map)) Creates embedded Google map centered with a pin on the given location.
+* [ocxsect](https://github.com/philbarker/ocxsect) adds semantic HTML5 sectioning elements into the generated html, e.g. `~~S section 1~~` becomes `<section id="section1">`.
 
 ## URL conversion
 * [markdown-urlize](http://github.com/r0wb0t/markdown-urlize) Liberal url-to-link conversion
