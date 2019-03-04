@@ -55,7 +55,7 @@ __If you write an extension, please add it to this list.__
 * [lead-trail](https://github.com/hdra/mdx-lead-trail) Add identifying class name to the first and last element of the document.
 * [newtab](https://github.com/Undeterminant/markdown-newtab) Adds target="_blank" to links
 * [python-markdown-yaml-meta-data](http://github.com/teoric/python-markdown-yaml-meta-data) Use YAML meta data, like pandoc
-* [python-markdown-full-yaml-metadata](https://github.com/cryptomaniac512/python-markdown-full-yaml-metadata) Use YAML meta data with all YAML features
+* [python-markdown-full-yaml-metadata](https://github.com/sivakov512/python-markdown-full-yaml-metadata) Use YAML meta data with all YAML features
 * [plantuml-markdown](https://github.com/mikitex70/plantuml-markdown) Adds the possibility to integrate [PlantUML diagrams](http://plantuml.sourceforge.net)
 * [Markdown-Include](https://github.com/cmacmackin/markdown-include) 
 ([PyPI](https://pypi.python.org/pypi/markdown-include)) Provides syntax which will include the contents of other files 
