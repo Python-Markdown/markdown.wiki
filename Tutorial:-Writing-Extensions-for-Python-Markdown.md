@@ -277,7 +277,7 @@ class MultiExtension(Extension):
     def extendMarkdown(self, md, md_globals):
         # Delete the old patterns
         del md.inlinePatterns['strong']
-        del md.inlinePatterns['em']
+        del md.inlinePatterns['emphasis']
         del md.inlinePatterns['strong_em']
         del md.inlinePatterns['em_strong']
         del md.inlinePatterns['emphasis2']
