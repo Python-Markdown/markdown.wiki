@@ -1,4 +1,4 @@
-The format for the JSON or the YML file is summarized in this page.
+The format for the JSON configuration file is summarized in this page.
 
 ## JSON
 
