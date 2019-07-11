@@ -98,7 +98,7 @@ __If you write an extension, please add it to this list.__
     - [escapeall](http://facelessuser.github.io/pymdown-extensions/extensions/escapeall/) Changes escape (`\`) so that it escapes everything so you don't have to remember what it escapes (especially if an extension appends escapes).
     - [extra](http://facelessuser.github.io/pymdown-extensions/extensions/extra/) Alternative extra module that replaces `fenced_code` with `superfences` and `smart_strong` with `betterem`.
     - [extrarawhtml](http://facelessuser.github.io/pymdown-extensions/extensions/extrarawhtml/) A wrapper that splits out raw HTML parser from Python Markdown's extra module.  Great if you don't want to enable all of extra.
-    - [github](http://facelessuser.github.io/pymdown-extensions/extensions/github/) A convenience extension that loads up a specific set of extensions to give a GFM feel.
+    - ~~[github](http://facelessuser.github.io/pymdown-extensions/extensions/github/) A convenience extension that loads up a specific set of extensions to give a GFM feel.~~ This has been [deprecated](https://github.com/facelessuser/pymdown-extensions/issues/159) since Nov 2019
     - [magiclink](http://facelessuser.github.io/pymdown-extensions/extensions/magiclink/) Auto-link email and http addresses.
     - [mark](http://facelessuser.github.io/pymdown-extensions/extensions/mark/) Insert `mark` tags.  Syntax uses `=`.
     - [pathconverter](http://facelessuser.github.io/pymdown-extensions/extensions/pathconverter/) Provides absolute or relative path conversions for relative links.
