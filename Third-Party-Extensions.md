@@ -47,7 +47,7 @@ __If you write an extension, please add it to this list.__
   * [markdown-captions](http://github.com/evidlo/markdown_captions) - converts images with alt text to `<figure>` with `<figcaption>`
   * [markdown-figcap](https://github.com/funk1d/markdown-figcap) ([PyPI](https://pypi.org/project/markdown-figcap/)) Handle `<figure>` and `<figcaption>`.
   * [figureAltCaption](https://github.com/jdittrich/figureAltCaption) – Generates a Figure Caption for each Image which stands alone in a paragraph based on its alt-Text – like [pandoc’s handling of images/figures](http://pandoc.org/README.html#extension-implicit_figures)
-  * [yafg](https://git.sr.ht/~ferruck/yafg) – Generates a `<figure>` with a `<figcaption>` originating from the image's `title` attribute.
+  * [yafg](https://git.sr.ht/~ferruck/yafg) ([PyPI](https://pypi.org/project/yafg/)) – Generates a `<figure>` with a `<figcaption>` originating from the image's `title` attribute.
 * [custom-span-class](https://github.com/exaroth/mdx_custom_span_class) ([Updated version](https://github.com/wilhelmer/mdx_custom_span_class))- easily wrap text with `<span>` containing custom class. 
 * [smartypants](https://bitbucket.org/jeunice/mdx_smartypants) Typographic Characters etc.
 * [markdown-typografix](http://code.google.com/p/markdown-typografix/)  Typographic Characters etc.
