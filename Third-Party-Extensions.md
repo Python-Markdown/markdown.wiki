@@ -35,8 +35,7 @@ __If you write an extension, please add it to this list.__
 * [markdown-magic](https://github.com/RadhikaG/markdown-magic) ([PyPI](https://pypi.python.org/pypi/markdown-magic)) Autocreates memes and finds the best-fitting gifs for your posts using Markdown.
 * [mdx-google-map](https://github.com/tictocs/markdown-google-map) ([PyPI](https://pypi.python.org/pypi/mdx-google-map)) Creates embedded Google map centered with a pin on the given location.
 * [ocxsect](https://github.com/philbarker/ocxsect) ([PyPI](https://pypi.org/project/ocxsect/)) Adds semantic HTML5 sectioning elements into the generated html, e.g. `~~S section 1~~` becomes `<section id="section1">`.
-* [prependline](https://gitlab.com/ayblaq/prependline) Prepends new line to all lists that exists in the markdown document.
-
+* [prependline](https://gitlab.com/ayblaq/prependline) ([PyPI](https://pypi.org/project/prependline/1.0/)) Prepends new line to all lists that exists in the markdown document.
 ## URL conversion
 * [markdown-urlize](http://github.com/r0wb0t/markdown-urlize) Liberal url-to-link conversion
 * [Mdx Linkify](https://github.com/daGrevis/mdx_linkify) Converts links to HTML anchors using Bleach instead of regexes,
