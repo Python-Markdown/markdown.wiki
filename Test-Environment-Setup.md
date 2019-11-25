@@ -1,3 +1,7 @@
+> ## Note
+> 
+> ***This guide it out-of-date***. For current recommendations for setting up a development environment, please see the relevant section of the [Contributing Guide](https://python-markdown.github.io/contributing/#development-environment). As explained there, it is expected that most of the tests can be run on the Ci server and do not need to be run locally. However, in the event that you still need to run tests locally, the general guidelines below may be helpful. 
+
 Python-Markdown uses [nose] and [tox] for tests. Tox allows the nose tests to easily be run in all supported versions of Python. For that to work, all supported versions of Python need to be installed on the system. Then the testing tools need to be installed.
 
 __These instructions assume a typical Ubuntu Linux system (also known to work on Mint).__
