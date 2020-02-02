@@ -174,7 +174,7 @@ We can do the same for `'emphasis'`:
 class MyExtension(Extension):
     def extendMarkdown(self, md, md_globals):
         ...
-        emph_tag = SimpleTagPattern(EMPH_RE, 'emphasis')
+        emph_tag = SimpleTagPattern(EMPH_RE, 'em')
         md.inlinePatterns['emphasis'] = emph_tag
 ```
 
@@ -208,7 +208,7 @@ class MyExtension(Extension):
         md.inlinePatterns.add('ins', ins_tag, '>del')
         strong_tag = SimpleTagPattern(STRONG_RE, 'strong')
         md.inlinePatterns['strong'] = strong_tag
-        emph_tag = SimpleTagPattern(EMPH_RE, 'emphasis')
+        emph_tag = SimpleTagPattern(EMPH_RE, 'em')
         md.inlinePatterns['emphasis'] = emph_tag
         del md.inlinePatterns['strong_em']
         del md.inlinePatterns['em_strong']
