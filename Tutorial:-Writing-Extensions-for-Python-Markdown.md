@@ -243,7 +243,7 @@ Let's refactor our four regular expressions into one new expression:
 MULTI_RE = r'([*/_-]{2})(.*?)\2'
 ```
 
-As no generic pattern class exists that will be able to use that regular expression, we will need to define our own. All pattern classes should inherit from the `markdown.inlinpatterns.Pattern` base class. At the very least, our subclass should define a `handleMatch` method which accepts a regex [`MatchObject`][mo] and returns an ElementTree [`Element`][el].
+As no generic pattern class exists that will be able to use that regular expression, we will need to define our own. All pattern classes should inherit from the `markdown.inlinepatterns.Pattern` base class. At the very least, our subclass should define a `handleMatch` method which accepts a regex [`MatchObject`][mo] and returns an ElementTree [`Element`][el].
 
 [mo]: https://docs.python.org/2/library/re.html#match-objects
 [el]: https://docs.python.org/2/library/xml.etree.elementtree.html#xml.etree.ElementTree.Element
