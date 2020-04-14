@@ -239,6 +239,8 @@ Let's refactor our four regular expressions into one new expression:
 MULTI_RE = r'([*/_-]{2})(.*?)\2'
 ```
 
+Note the regular expression will be modified to capture one group first, so this can be read as 'get two matching punctuation marks as group 2, the tagged text as group 3, and then another copy of the punctuation marks'.
+
 As no generic pattern class exists that will be able to use that regular expression, we will need to define our own. All pattern classes should inherit from the `markdown.inlinepatterns.Pattern` base class. At the very least, our subclass should define a `handleMatch` method which accepts a regex [`MatchObject`][mo] and returns an ElementTree [`Element`][el].
 
 [mo]: https://docs.python.org/2/library/re.html#match-objects
