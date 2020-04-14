@@ -243,8 +243,8 @@ Note the regular expression will be modified to capture one group first, so this
 
 As no generic pattern class exists that will be able to use that regular expression, we will need to define our own. All pattern classes should inherit from the `markdown.inlinepatterns.Pattern` base class. At the very least, our subclass should define a `handleMatch` method which accepts a regex [`MatchObject`][mo] and returns an ElementTree [`Element`][el].
 
-[mo]: https://docs.python.org/2/library/re.html#match-objects
-[el]: https://docs.python.org/2/library/xml.etree.elementtree.html#xml.etree.ElementTree.Element
+[mo]: https://docs.python.org/3/library/re.html#match-objects
+[el]: https://docs.python.org/3/library/xml.etree.elementtree.html#xml.etree.ElementTree.Element
 
 ```python
 from markdown.inlinepatterns import Pattern
@@ -501,7 +501,7 @@ Notice that we got support for the extension_configs keyword with no extra work.
 
 As a `setup.py` script has already been created, the most important part of preparing an extension for distribution is completed. However, the setup script was pretty basic. It is recommended that a little more metadata be included, in particular the developer's name, email address and a URL for the project (see the section [Writing the Setup Script][pydoc] of the Python documentation for an example). It is also suggested that at a minimum README and LICENCE files be included in the directory.
 
-[pydoc]: https://docs.python.org/2/distutils/setupscript.html#setup-script
+[pydoc]: https://docs.python.org/3/distutils/setupscript.html#setup-script
 
 At this point, you could commit your code to a version control system (such as Git, Mercurial, Subversion or Bazaar) and upload it to a host which supports your system of choice. Then your users can easily use a [pip command][pipvcs] to download and install your extension. 
 
@@ -510,7 +510,7 @@ At this point, you could commit your code to a version control system (such as G
 Or, for an even simpler command, you could upload your project to the [Python Package Index][PyPI]. Alternatively, you could use some of the subcommands (such as `sdist`) available on the setup.py script to create a file (such as a zip or tar file) to provide for your users to download. While the specifics are beyond the scope of this tutorial, the Python documentation on [Distributing Python Modules][distutils]  and the Setuptools Documentation on [Building and Distributing Packages][stbd] both offer explanations of the options available.
 
 [PyPI]: https://pypi.python.org/pypi
-[distutils]: https://docs.python.org/2/distutils/index.html
+[distutils]: https://docs.python.org/3/distutils/index.html
 [stbd]: https://pythonhosted.org/setuptools/setuptools.html
 
 ## Conclusion
