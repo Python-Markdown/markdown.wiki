@@ -361,13 +361,13 @@ Then, we need to define our config options on our new `Extension` subclass:
 
 ```python
 class ConfigExtension(Extension):
-    def __init__(self, *args, **kwargs):
+    def __init__(self, **kwargs):
         # Define config options and defaults
         self.config = {
             'ins_del': [False, 'Enable Insert and Delete syntax.']
         }
         # Call the parent class's __init__ method to configure options
-        super(ConfigExtension, self).__init__(*args, **kwargs)
+        super(ConfigExtension, self).__init__(**kwargs)
 ```
 
 First, we defined our config options as a dict. The keys are the names of each option. Each value is a two item list (we can't use tuples as they are immutable and config options need to be mutable). The first item in the list is the value of the option, and the second item is a description used for documentation purposes.
@@ -395,13 +395,13 @@ STRONG_EM_RE = r'([*/]{2})(.*?)\2'
 INS_DEL_RE = r'([_-]{2})(.*?)\2'
 
 class ConfigExtension(Extension):
-    def __init__(self, *args, **kwargs):
+    def __init__(self, **kwargs):
         # Define config options and defaults
         self.config = {
             'ins_del': [False, 'Enable Insert and Delete syntax.']
         }
         # Call the parent class's __init__ method to configure options
-        super(ConfigExtension, self).__init__(*args, **kwargs)
+        super(ConfigExtension, self).__init__(**kwargs)
         
     def extendMarkdown(self, md):
         # Delete the old patterns
