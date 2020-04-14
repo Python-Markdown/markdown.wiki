@@ -262,7 +262,7 @@ class MultiPattern(Pattern):
         elif m.group(2) == '__':
             # Underline
             tag = 'ins'
-        elif m.group(2) == '--':
+        else:   # must be m.group(2) == '--':
             # Strike
             tag = 'del'
         # Create the Element
@@ -307,8 +307,8 @@ class MultiPattern(Pattern):
             tag = 'em'
         elif m.group(2) == '__':
             # Underline
-            tag = 'ins'
-        elif m.group(2) == '--':
+            tag = 'ins'        
+        else:   # must be m.group(2) == '--':
             # Strike
             tag = 'del'
         # Create the Element
