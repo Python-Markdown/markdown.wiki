@@ -154,9 +154,9 @@ STRONG_RE = r'(\*\*)(.*?)\*\*'
 EMPH_RE = r'(\/\/)(.*?)\/\/'
 ```
 
-Now we need to insert these into the markdown parser. However, unlike with insert and delete, we need to override the existing inline patterns. Markdown's strong and emphasis syntax is currently implemented with five inline patterns; `'strong'`, `'emphasis'`, `'emphasis2'`, `'strong_em'`, and `'em_strong'`.
+Now we need to insert these into the markdown parser. However, unlike with insert and delete, we need to override the existing inline patterns. Markdown's strong and emphasis syntax is currently implemented with two inline patterns; `'em_strong'` (for asterixes) and `'em_strong2'` (for underscores).  
 
-Let's override `'strong'` first.
+Let's override `'em_strong'` first.
 
 ```python
 class MyExtension(Extension):
@@ -165,12 +165,12 @@ class MyExtension(Extension):
         # Create new strong pattern
         strong_tag = SimpleTagPattern(STRONG_RE, 'strong')
         # Override existing strong pattern
-        md.inlinePatterns['strong'] = strong_tag
+        md.inlinePatterns['em_strong'] = strong_tag
 ```
 
-Notice that rather than "add"ing a new pattern before or after an existing pattern, we simple reassigned the value of a pattern named `'strong'`. This is because the old pattern named '`strong'` already existed and we don't need to change its location in the parser. So we simply assign a new pattern instance to it.
+Notice that rather than "add"ing a new pattern before or after an existing pattern, we simple reassigned the value of a pattern named `'em_strong'`. This is because the old pattern named '`strong'` already existed and we don't need to change its location in the parser. So we simply assign a new pattern instance to it.  Like, `add()`, this method is deprecated, so you may need to `md.inlinePatterns.register(strong_tag, 'em_strong', 60)` later.
 
-We can do the same for `'emphasis'`:
+We can set `'emphasis'` by assigning it as well.  It will get a default priority of very low:
 
 ```python
 class MyExtension(Extension):
@@ -180,15 +180,13 @@ class MyExtension(Extension):
         md.inlinePatterns['emphasis'] = emph_tag
 ```
 
-Now we have three old patterns left, `'emphasis2'`, `'strong_em'` and `'em_strong'`. The `'Emphasis2'` pattern was just a special case so that `under_scored_words` were not mistaken for emphasis, but as our new syntax requires double underscores, it's not needed any more. Therefore, we can delete it. The same applies for `'strong_em'` and `'em_strong'`. With the Markdown syntax, due to both strong and emphasis using the same characters, special cases were needed to match the two nested together (i.e.: `***like this***` or `***like*this**`). Again this isn't needed for our new syntax. We can delete the three in the same way we would delete dict items:
+Now we have one old patterns left, `'em_strong2'`. The `'em_strong2'` pattern just handled underscores, including the special case that `under_scored_words` are not emphasis, but as our new syntax requires double underscores, it's not needed any more. Therefore, we can delete it. With the Markdown syntax, due to both strong and emphasis using the same characters, special cases were needed to match the two nested together (i.e.: `___like this___` or `___like_this__`). Again this isn't needed for our new syntax. We can delete it by deregistering it:
 
 ```python
 class MyExtension(markdown.Extension):
     def extendMarkdown(self, md):
         ...
-        del md.inlinePatterns['strong_em']
-        del md.inlinePatterns['em_strong']
-        del md.inlinePatterns['emphasis2']
+        md.inlinePatterns.deregister('em_strong2')
 ```
 
 That implements all of our new syntax. For completeness, the entire extension should look like this:
@@ -209,12 +207,10 @@ class MyExtension(Extension):
         ins_tag = SimpleTagPattern(INS_RE, 'ins')
         md.inlinePatterns.add('ins', ins_tag, '>del')
         strong_tag = SimpleTagPattern(STRONG_RE, 'strong')
-        md.inlinePatterns['strong'] = strong_tag
+        md.inlinePatterns['em_strong'] = strong_tag
         emph_tag = SimpleTagPattern(EMPH_RE, 'em')
         md.inlinePatterns['emphasis'] = emph_tag
-        del md.inlinePatterns['strong_em']
-        del md.inlinePatterns['em_strong']
-        del md.inlinePatterns['emphasis2']
+        md.inlinePatterns.deregister('em_strong2')
 ```
  
 And to make sure it is working properly, run the following from the Python interpreter:
