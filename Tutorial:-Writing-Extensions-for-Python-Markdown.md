@@ -88,7 +88,7 @@ The first step is to write a regular expression to match the del syntax.
 DEL_RE = r'(--)(.*?)--'
 ```
 
-Note that the first set of hyphens (`(--)`) are grouped in parentheses. This is because we will be using a generic pattern class provided by Python-Markdown. Specifically, the `SimpleTextPattern` which expects the text content to be found in `group(3)` of the regular expression. As the entire text (including markup) will be in `group(1)`, we add the extra group to force the content we want into`group(3)`.
+Note that the first set of hyphens (`(--)`) are grouped in parentheses, making our content the second group. This is because we will be using a generic pattern class provided by Python-Markdown. Specifically, the `SimpleTextPattern` which will modify the pattern to prepend another group, and then expects the text content to be found in `group(3)` of the new regular expression. We add the extra group to force the content we want into`group(3)`.
 
 Also note that the content is matched using a non-greedy match `(.*?)`. Otherwise, everything between the first occurrence and the last would all be placed inside one `<del>` tag, which we do not want.
 
