@@ -108,9 +108,11 @@ class MyExtension(Extension):
         md.inlinePatterns.add('del', del_tag, '>not_strong')
 ```
 
-If you noticed, we added two lines. The first line creates an instance of a `markdown.inlinepatterns.SimpleTagPattern`. This generic pattern class takes two arguments; the regular expression to match against (in this case `DEL_RE`), and the name of the tag to insert the text of `group(3)` into (`'del'`).
+If you noticed, we added two lines. The first line creates an instance of a `markdown.inlinePatterns.SimpleTagPattern`. This generic pattern class takes two arguments; the regular expression to match against (in this case `DEL_RE`), and the name of the tag to insert the text of `group(3)` into (`'del'`).
 
-The second line adds our new pattern to the Markdown parser. In the event that it is not obvious, the `extendMarkdown` method of any `markdown.Extension` class is passed "md", the instance of the `Markdown` class we want to modify. In this case, we are inserting a new inline pattern named `'del'`, using our pattern instance `del_tag` after the pattern named "not_strong" (thus the `'>not_strong'`).
+The second line adds our new pattern to the Markdown parser. In the event that it is not obvious, the `extendMarkdown` method of any `markdown.Extension` class is passed "md", the instance of the `Markdown` class we want to modify. In this case, we are inserting a new inline pattern named `'del'`, using our pattern instance `del_tag` after the pattern named "not_strong" (thus the `'>not_strong'`).  
+
+This time, we used the `add` method, even though it is deprecated.  In a future version, you will first need to determine the actual priority number, looking in [inline_patterns.py's build_inlinepatterns()](https://github.com/Python-Markdown/markdown/blob/master/markdown/inlinepatterns.py#L73), choosing 75 as a bit before "not_strong", and then using `md.inlinePatterns.register(del_tag, 'del', 75)`.
 
 Now let's test our new extension. Open a python interpreter and try the following:
 
