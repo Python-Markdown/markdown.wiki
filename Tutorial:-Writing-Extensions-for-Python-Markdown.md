@@ -180,7 +180,7 @@ class MyExtension(Extension):
         md.inlinePatterns['emphasis'] = emph_tag
 ```
 
-Now we have one old patterns left, `'em_strong2'`. The `'em_strong2'` pattern just handled underscores, including the special case that `under_scored_words` are not emphasis, but as our new syntax requires double underscores, it's not needed any more. Therefore, we can delete it. With the Markdown syntax, due to both strong and emphasis using the same characters, special cases were needed to match the two nested together (i.e.: `___like this___` or `___like_this__`). Again this isn't needed for our new syntax. We can delete it by deregistering it:
+Now we have one old pattern left, `'em_strong2'`. The `'em_strong2'` pattern just handled underscores, including the special case that `under_scored_words` are not emphasis, but as our new syntax requires double underscores, it's not needed any more. Therefore, we can delete it. With the Markdown syntax, due to both strong and emphasis using the same characters, special cases were needed to match the two nested together (i.e.: `___like this___` or `___like_this__`). Again this isn't needed for our new syntax. We can delete it by deregistering it:
 
 ```python
 class MyExtension(markdown.Extension):
@@ -277,14 +277,12 @@ Now we need to tell Markdown about our new pattern and delete the now unnecessar
 class MultiExtension(Extension):
     def extendMarkdown(self, md):
         # Delete the old patterns
-        del md.inlinePatterns['strong']
-        del md.inlinePatterns['emphasis']
-        del md.inlinePatterns['strong_em']
-        del md.inlinePatterns['em_strong']
-        del md.inlinePatterns['emphasis2']
-        del md.inlinePatterns['not_strong']
+        md.inlinePatterns.deregister('em_strong')
+        md.inlinePatterns.deregister('em_strong2')
+        md.inlinePatterns.deregister('not_strong')
+
         # Add our new MultiPattern
-		multi = MultiPattern(MULTI_RE)
+	multi = MultiPattern(MULTI_RE)
         md.inlinePatterns['multi'] = multi
 ```
 
@@ -319,12 +317,10 @@ class MultiPattern(Pattern):
 class MultiExtension(Extension):
     def extendMarkdown(self, md):
         # Delete the old patterns
-        del md.inlinePatterns['strong']
-        del md.inlinePatterns['emphasis']
-        del md.inlinePatterns['strong_em']
-        del md.inlinePatterns['em_strong']
-        del md.inlinePatterns['emphasis2']
-        del md.inlinePatterns['not_strong']
+        md.inlinePatterns.deregister('em_strong')
+        md.inlinePatterns.deregister('em_strong2')
+        md.inlinePatterns.deregister('not_strong')
+
         # Add our new MultiPattern
         multi = MultiPattern(MULTI_RE)
         md.inlinePatterns['multi'] = multi
@@ -405,12 +401,10 @@ class ConfigExtension(Extension):
         
     def extendMarkdown(self, md):
         # Delete the old patterns
-        del md.inlinePatterns['strong']
-        del md.inlinePatterns['emphasis']
-        del md.inlinePatterns['strong_em']
-        del md.inlinePatterns['em_strong']
-        del md.inlinePatterns['emphasis2']
-        del md.inlinePatterns['not_strong']
+        md.inlinePatterns.deregister('em_strong')
+        md.inlinePatterns.deregister('em_strong2')
+        md.inlinePatterns.deregister('not_strong')
+
         # Add STRONG_EM pattern
         strong_em = MultiPattern(STRONG_EM_RE)
         md.inlinePatterns['strong_em'] = strong_em
