@@ -248,7 +248,8 @@ As no generic pattern class exists that will be able to use that regular express
 
 ```python
 from markdown.inlinepatterns import Pattern
-from markdown util import etree
+from markdown.extensions import Extension
+import xml.etree.ElementTree as etree
 
 class MultiPattern(Pattern):
     def handleMatch(self, m):
@@ -291,7 +292,8 @@ For completeness, the newly added code should look like this:
 
 ```python
 from markdown.inlinepatterns import Pattern
-from markdown.util import etree
+from markdown.extensions import Extension
+import xml.etree.ElementTree as etree
 
 MULTI_RE = r'([*/_-]{2})(.*?)\2'
 
