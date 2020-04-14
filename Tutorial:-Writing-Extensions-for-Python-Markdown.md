@@ -36,7 +36,7 @@ Create the first Python file, name it `myextension.py`, and add the following bo
 from markdown.extensions import Extension
 
 class MyExtension(Extension):
-   def extendMarkdown(self, md, md_globals):
+   def extendMarkdown(self, md):
        # Insert code here to change markdown's behavior.
        pass
 ```
@@ -101,7 +101,7 @@ from markdown.inlinepatterns import SimpleTagPattern
 DEL_RE = r'(--)(.*?)--'
     
 class MyExtension(Extension):
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         # Create the del pattern
         del_tag = SimpleTagPattern(DEL_RE, 'del')
         # Insert del pattern into markdown parser
@@ -110,7 +110,7 @@ class MyExtension(Extension):
 
 If you noticed, we added two lines. The first line creates an instance of a `markdown.inlinepatterns.SimpleTagPattern`. This generic pattern class takes two arguments; the regular expression to match against (in this case `DEL_RE`), and the name of the tag to insert the text of `group(3)` into (`'del'`).
 
-The second line adds our new pattern to the Markdown parser. In the event that it is not obvious, the `extendMarkdown` method of any `markdown.Extension` class is passed two arguments; "md" and "md_globals". "md" is the instance of the `Markdown` class we want to modify. In this case, we are inserting a new inline pattern named `'del'`, using our pattern instance `del_tag` after the pattern named "not_strong" (thus the `'>not_strong'`).
+The second line adds our new pattern to the Markdown parser. In the event that it is not obvious, the `extendMarkdown` method of any `markdown.Extension` class is passed "md", the instance of the `Markdown` class we want to modify. In this case, we are inserting a new inline pattern named `'del'`, using our pattern instance `del_tag` after the pattern named "not_strong" (thus the `'>not_strong'`).
 
 Now let's test our new extension. Open a python interpreter and try the following:
 
@@ -132,7 +132,7 @@ DEL_RE = r'(--)(.*?)--'
 INS_RE = r'(__)(.*?)__'
     
 class MyExtension(Extension):
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         del_tag = SimpleTagPattern(DEL_RE, 'del')
         md.inlinePatterns.add('del', del_tag, '>not_strong')
         ins_tag = SimpleTagPattern(INS_RE, 'ins')
@@ -158,7 +158,7 @@ Let's override `'strong'` first.
 
 ```python
 class MyExtension(Extension):
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         ...
         # Create new strong pattern
         strong_tag = SimpleTagPattern(STRONG_RE, 'strong')
@@ -172,7 +172,7 @@ We can do the same for `'emphasis'`:
 
 ```python
 class MyExtension(Extension):
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         ...
         emph_tag = SimpleTagPattern(EMPH_RE, 'em')
         md.inlinePatterns['emphasis'] = emph_tag
@@ -182,7 +182,7 @@ Now we have three old patterns left, `'emphasis2'`, `'strong_em'` and `'em_stron
 
 ```python
 class MyExtension(markdown.Extension):
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         ...
         del md.inlinePatterns['strong_em']
         del md.inlinePatterns['em_strong']
@@ -201,7 +201,7 @@ STRONG_RE = r'(\*\*)(.*?)\*\*'
 EMPH_RE = r'(\/\/)(.*?)\/\/'
 
 class MyExtension(Extension):
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         del_tag = SimpleTagPattern(DEL_RE, 'del')
         md.inlinePatterns.add('del', del_tag, '>not_strong')
         ins_tag = SimpleTagPattern(INS_RE, 'ins')
@@ -274,7 +274,7 @@ Now we need to tell Markdown about our new pattern and delete the now unnecessar
 
 ```python
 class MultiExtension(Extension):
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         # Delete the old patterns
         del md.inlinePatterns['strong']
         del md.inlinePatterns['emphasis']
@@ -315,7 +315,7 @@ class MultiPattern(Pattern):
         return el
 
 class MultiExtension(Extension):
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         # Delete the old patterns
         del md.inlinePatterns['strong']
         del md.inlinePatterns['emphasis']
@@ -373,7 +373,7 @@ First, we defined our config options as a dict. The keys are the names of each o
 Finally, refactor the `extendMarkdown` method to account for the config option:
 
 ```python
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         ...
         # Add STRONG_EM pattern
         strong_em = MultiPattern(STRONG_EM_RE)
@@ -401,7 +401,7 @@ class ConfigExtension(Extension):
         # Call the parent class's __init__ method to configure options
         super(ConfigExtension, self).__init__(*args, **kwargs)
         
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         # Delete the old patterns
         del md.inlinePatterns['strong']
         del md.inlinePatterns['emphasis']
