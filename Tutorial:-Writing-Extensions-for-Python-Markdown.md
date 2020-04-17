@@ -512,11 +512,11 @@ Or, for an even simpler command, you could upload your project to the [Python Pa
 While this tutorial only demonstrated use of [Inline Patterns], the extension API also includes support for [Preprocessors], [Blockprocessors], [Treeprocessors] and [Postprocessors]. Even though each type of processor serves a different purpose---running at a different stage in the parsing process---the same basic principles apply to each type of processor. In fact, a single extension can alter multiple different types of processors.
 
 
-[Inline Patterns]: https://pythonhosted.org/Markdown/extensions/api.html#inlinepatterns
-[Preprocessors]: https://pythonhosted.org/Markdown/extensions/api.html#preprocessors
-[Blockprocessors]: https://pythonhosted.org/Markdown/extensions/api.html#blockparser
-[Treeprocessors]: https://pythonhosted.org/Markdown/extensions/api.html#treeprocessors
-[Postprocessors]: https://pythonhosted.org/Markdown/extensions/api.html#postprocessors
+[Inline Patterns]: https://python-markdown.github.io/extensions/api#inlinepatterns
+[Preprocessors]: https://python-markdown.github.io/extensions/api#preprocessors
+[Blockprocessors]: https://python-markdown.github.io/extensions/api#blockparser
+[Treeprocessors]: https://python-markdown.github.io/extensions/api#treeprocessors
+[Postprocessors]: https://python-markdown.github.io/extensions/api#postprocessors
 
 Reviewing the [API Documentation] and the [source code] of the various built-in extensions should provide you with enough information to build you own great extensions. Of course, if you would like assistance, feel free to ask for help on the [mailing list]. And please, don't forget to list your extensions on the [wiki] so other people can find them.
 
