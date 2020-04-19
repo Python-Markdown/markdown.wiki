@@ -453,8 +453,8 @@ In fact, if you created a new class in each of the steps above rather than refac
 However, if you intend to distribute your extension as a standalone module for others to incorporate into their projects, you may want to enable support for a shorter name. No doubt, `'myextension'` is easier for your users to type (and you to document) than `'myextension:MyExtension'`. And as all of the built-in extensions that ship with Python-Markdown work this way, users will likely expect the same. To enable this feature, add the following to the bottom of your extension:
 
 ```python
-def makeExtension(*args, **kwargs):
-    return ConfigExtension(*args, **kwargs)
+def makeExtension(**kwargs):
+    return ConfigExtension(**kwargs)
 ```
 
 Note that this module level function simply returns an instance of your `Extension` subclass. When Markdown is provided with a string, it expects that string to use Python's dot notation pointing to the importable path of the module. Then if no colon is found in the string, it calls the `makeExtension` function found in that module.
