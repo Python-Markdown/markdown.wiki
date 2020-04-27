@@ -36,6 +36,7 @@ __If you write an extension, please add it to this list.__
 * [mdx-google-map](https://github.com/tictocs/markdown-google-map) ([PyPI](https://pypi.python.org/pypi/mdx-google-map)) Creates embedded Google map centered with a pin on the given location.
 * [ocxsect](https://github.com/philbarker/ocxsect) ([PyPI](https://pypi.org/project/ocxsect/)) Adds semantic HTML5 sectioning elements into the generated html, e.g. `~~S section 1~~` becomes `<section id="section1">`.
 * [prependnewline](https://gitlab.com/ayblaq/prependnewline) ([PyPI](https://pypi.org/project/prependnewline)) Prepends new line to all lists that exists in the markdown document.
+* [mdx_gh_links](https://github.com/Python-Markdown/github-links) Adds support for shorthand links to GitHub users (`@mention`) , repositories, issues (`#123`) and commits.
 
 ## URL conversion
 * [markdown-urlize](http://github.com/r0wb0t/markdown-urlize) Liberal url-to-link conversion
