@@ -88,6 +88,8 @@ __If you write an extension, please add it to this list.__
   Markup of Emoji in the markdown document.
 * [markdown-autodirection](https://github.com/aliva/python-markdown-autodirection)
   Adds `dir="auto"` attribute to paragraphs, This will help browser to set text direction based on the content of each paragraph
+* [mkpatcher](https://github.com/ofek/mkpatcher)
+  Allows arbitrary scripts to modify input files. Especially useful for MkDocs.
 
 ## Bundles
 * [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) ([PyPI](https://pypi.python.org/pypi/pymdown-extensions)): A collection of Python Markdown extensions.  Mix and match what you like.
