@@ -93,6 +93,10 @@ __If you write an extension, please add it to this list.__
   Allows arbitrary scripts to modify input files. Especially useful for MkDocs.
 * [mdform](https://github.com/hgrecco/mdform)
   Transform a markdown document into a Jinja2 Template and WTForm class.
+* [CustomBlocks](https://github.com/vokimon/markdown-customblocks) ([PyPI](https://pypi.org/project/markdown-customblocks)) :
+  A common markup for parametrizable and nestable components that can be extended by defining a Python function. Includes examples for div container, admonition, figure, linkcard, youtube, vimeo, twitter, goteo and verkami.
+
+
 
 ## Bundles
 * [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) ([PyPI](https://pypi.python.org/pypi/pymdown-extensions)): A collection of Python Markdown extensions.  Mix and match what you like.
@@ -117,3 +121,4 @@ __If you write an extension, please add it to this list.__
     - [tasklist](http://facelessuser.github.io/pymdown-extensions/extensions/tasklist/) Adds tasklist support.
     - [tilde](http://facelessuser.github.io/pymdown-extensions/extensions/tilde/) Insert `del` and `subscript` tags.  Syntax is built around `~`.
     - [inlinehilite](http://facelessuser.github.io/pymdown-extensions/extensions/inlinehilite/) Like CodeHilite, but for inline code blocks.
+
