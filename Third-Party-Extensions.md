@@ -47,6 +47,7 @@ __If you write an extension, please add it to this list.__
 
 ## Generic / Structure
 * figures/captions
+  * [caption](https://pypi.org/project/caption/) – manages captions by applying style and auto-numbering to figure content.
   * [markdown-captions](http://github.com/evidlo/markdown_captions) - converts images with alt text to `<figure>` with `<figcaption>`
   * [markdown-figcap](https://github.com/funk1d/markdown-figcap) ([PyPI](https://pypi.org/project/markdown-figcap/)) Handle `<figure>` and `<figcaption>`.
   * [figureAltCaption](https://github.com/jdittrich/figureAltCaption) – Generates a Figure Caption for each Image which stands alone in a paragraph based on its alt-Text – like [pandoc’s handling of images/figures](http://pandoc.org/README.html#extension-implicit_figures)
