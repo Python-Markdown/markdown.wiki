@@ -96,6 +96,7 @@ __If you write an extension, please add it to this list.__
   Transform a markdown document into a Jinja2 Template and WTForm class.
 * [CustomBlocks](https://github.com/vokimon/markdown-customblocks) ([PyPI](https://pypi.org/project/markdown-customblocks)) :
   A common markup for parametrizable and nestable components that can be extended by defining a Python function. Includes examples for div container, admonition, figure, linkcard, youtube, vimeo, twitter, goteo and verkami.
+* [LeidenMark](https://github.com/andredelft/leidenmark) ([PyPI](https://pypi.org/project/leidenmark)): for converting [Leiden+ epigraphic text](http://papyri.info/docs/leiden_plus) to TEI Epidoc XML.
 
 
 
