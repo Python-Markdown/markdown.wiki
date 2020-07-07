@@ -93,7 +93,11 @@ class ImageExtension(Extension):
 
 We [register] the `Treeprocessor` with a priority of `15`, which ensures that it runs after all inline processing is done.
 
+### Test 1
+
 Let's see that all together:
+
+**ImageExtension.py**
 
 ```python
 from markdown.treeprocessors import Treeprocessor
@@ -118,13 +122,11 @@ class InlineImageProcessor(Treeprocessor):
 class ImageExtension(Extension):
     def extendMarkdown(self, md):
         md.treeprocessors.register(InlineImageProcessor(md), 'inlineimageprocessor', 15)
-
-def makeExtension(*args, **kwargs):
-    return ImageExtension(*args, **kwargs)
-
 ```
 
-Now, save the code to `ImageExtension.py` and pass our extension to Markdown:
+Now, pass our extension to Markdown:
+
+**Test.py**
 
 ```python
 import markdown
@@ -136,12 +138,11 @@ input = """
 """
 
 from ImageExtension import ImageExtension
-
 html = markdown.markdown(input, extensions=[ImageExtension()])
-
+print(html)
 ```
 
-And that correctly returns the following output:
+And running `python Test.py` correctly returns the following output:
 
 ```html
 <p><img alt="a local image" src="/path/to/image.jpg"  title="A title."/></p>
@@ -197,7 +198,11 @@ class InlineImageProcessor(Treeprocessor):
 
 Finally, we can make use of the test method by replacing the `if attrib['src'].startswith('http'):` line of the `run` method with `if self.is_unknown_host(attrib['src']):`.
 
+### Test 2
+
 The final result should look like this:
+
+**ImageExtension.py**
 
 ```python
 from markdown.treeprocessors import Treeprocessor
@@ -239,6 +244,8 @@ class ImageExtension(Extension):
 
 Let's test that out:
 
+**Test.py**
+
 ```python
 import markdown
 
@@ -250,10 +257,13 @@ input = """
 ![an excluded remote image](http://exclude.com/image.jpg)
 """
 
+from ImageExtension import ImageExtension
 html = markdown.markdown(input, extensions=[ImageExtension(hosts=['example.com'])])
+print(html)
+
 ```
 
-And that correctly returns the following output:
+And running `python Test.py` returns the following output:
 
 ```html
 <p><img alt="a local image" src="/path/to/image.jpg"/></p>
