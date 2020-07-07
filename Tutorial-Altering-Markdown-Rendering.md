@@ -118,9 +118,13 @@ class InlineImageProcessor(Treeprocessor):
 class ImageExtension(Extension):
     def extendMarkdown(self, md):
         md.treeprocessors.register(InlineImageProcessor(md), 'inlineimageprocessor', 15)
+
+def makeExtension(*args, **kwargs):
+    return ImageExtension(*args, **kwargs)
+
 ```
 
-Now, we can pass our extension to Markdown:
+Now, save the code to `ImageExtension.py` and pass our extension to Markdown:
 
 ```python
 import markdown
@@ -131,7 +135,10 @@ input = """
 ![a remote image](http://example.com/image.jpg  "A title.")
 """
 
+from ImageExtension import ImageExtension
+
 html = markdown.markdown(input, extensions=[ImageExtension()])
+
 ```
 
 And that correctly returns the following output:
