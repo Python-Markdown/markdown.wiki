@@ -418,7 +418,7 @@ After saving your changes, open the Python interpreter:
 
 ```python
 >>> import markdown
->>> from multiextension import ConfigExtension
+>>> from myextension import ConfigExtension
 >>> txt = """
 ... Some __underline__
 ... Some --strike--
