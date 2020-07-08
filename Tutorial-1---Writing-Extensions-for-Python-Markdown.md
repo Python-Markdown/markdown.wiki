@@ -1,6 +1,6 @@
 ## Introduction
 
-In addition to providing a number of built-in extensions, Python-Markdown provides an application programming interface (API) which allows anyone to write their own extensions to alter the existing behavior and/or add new behavior. As the [API Documentation] can be a little overwhelming when starting out, the following tutorial will step you through the process of getting a simple extension working, then adding more features to it. Various steps will be repeated in different ways to demonstrate various parts of the API. 
+In addition to providing a number of built-in extensions, Python-Markdown provides an application programming interface (API) which allows anyone to write their own extensions to alter the existing behavior and/or add new behavior. As the [API Documentation] can be a little overwhelming when starting out, the following tutorial will step you through the process of getting a simple Inline Processor extension working, then adding more features to it. Various steps will be repeated in different ways to demonstrate various parts of the API. 
 
 [API Documentation]: https://python-markdown.github.io/extensions/api/
 
@@ -509,13 +509,12 @@ Or, for an even simpler command, you could upload your project to the [Python Pa
 
 ## Conclusion
 
-While this tutorial only demonstrated use of [Inline Patterns], the extension API also includes support for [Preprocessors], [Blockprocessors], [Treeprocessors] and [Postprocessors]. Even though each type of processor serves a different purpose---running at a different stage in the parsing process---the same basic principles apply to each type of processor. In fact, a single extension can alter multiple different types of processors.
+While this tutorial only demonstrated use of [Inline Processors], the extension API also includes support for [Preprocessors], [Block Processors], [Tree Processors] and [Postprocessors]. Even though each type of processor serves a different purpose---running at a different stage in the parsing process---the same basic principles apply to each type of processor. In fact, a single extension can alter multiple different types of processors.
 
-
-[Inline Patterns]: https://python-markdown.github.io/extensions/api#inlinepatterns
 [Preprocessors]: https://python-markdown.github.io/extensions/api#preprocessors
-[Blockprocessors]: https://python-markdown.github.io/extensions/api#blockparser
-[Treeprocessors]: https://python-markdown.github.io/extensions/api#treeprocessors
+[Block Processors]: https://python-markdown.github.io/extensions/api#blockparser
+[Tree Processors]: https://python-markdown.github.io/extensions/api#treeprocessors
+[Inline Processors]: https://python-markdown.github.io/extensions/api#inlinepatterns
 [Postprocessors]: https://python-markdown.github.io/extensions/api#postprocessors
 
 Reviewing the [API Documentation] and the [source code] of the various built-in extensions should provide you with enough information to build you own great extensions. Of course, if you would like assistance, feel free to ask for help on the [mailing list]. And please, don't forget to list your extensions on the [wiki] so other people can find them.
