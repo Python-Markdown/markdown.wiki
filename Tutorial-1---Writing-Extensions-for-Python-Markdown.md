@@ -418,7 +418,7 @@ After saving your changes, open the Python interpreter:
 
 ```python
 >>> import markdown
->>> from multiextension import MultiExtension
+>>> from multiextension import ConfigExtension
 >>> txt = """
 ... Some __underline__
 ... Some --strike--
@@ -427,10 +427,10 @@ After saving your changes, open the Python interpreter:
 ... """
 ... 
 >>> # First try it with ins_del set to True
->>> markdown.markdown(txt, extensions=[MultiExtension(ins_del=True)])
+>>> markdown.markdown(txt, extensions=[ConfigExtension(ins_del=True)])
 "<p>Some <ins>underline</ins>\nSome <del>strike</del>\nSome <strong>bold</strong>\nSome <em>italics</em>"
 >>> # Now try it with ins_del defaulting to False
->>> markdown.markdown(txt, extensions=[MultiExtension()])
+>>> markdown.markdown(txt, extensions=[ConfigExtension()])
 "<p>Some __underline__\nSome --strike--\nSome <strong>bold</strong>\nSome <em>italics</em>"
 ```
 
