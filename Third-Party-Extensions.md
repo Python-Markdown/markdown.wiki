@@ -62,6 +62,7 @@ __If you write an extension, please add it to this list.__
 * [RSS](https://gist.github.com/waylan/4773365) (previous shipped with Python-Markdown before version 3.0)
 * [lead-trail](https://github.com/hdra/mdx-lead-trail) Add identifying class name to the first and last element of the document.
 * [newtab](https://github.com/Undeterminant/markdown-newtab) Adds target="_blank" to links
+* [markdown_link_attr_modifier](https://github.com/Phuker/markdown_link_attr_modifier) Modify attributes of all `<a>` tag links. Python-Markdown 3.x supported.
 * [python-markdown-yaml-meta-data](http://github.com/teoric/python-markdown-yaml-meta-data) Use YAML meta data, like pandoc
 * [python-markdown-full-yaml-metadata](https://github.com/sivakov512/python-markdown-full-yaml-metadata) Use YAML meta data with all YAML features
 * [plantuml-markdown](https://github.com/mikitex70/plantuml-markdown) Adds the possibility to integrate [PlantUML diagrams](http://plantuml.sourceforge.net)
