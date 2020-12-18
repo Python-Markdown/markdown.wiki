@@ -20,7 +20,7 @@ __If you write an extension, please add it to this list.__
 * [KBD Extension](https://github.com/RickTalken/kbdextension) ([PyPI](https://pypi.org/project/kbdextension)) Adds support for the `<kbd>` tag.
 * [markdown-del-ins](https://github.com/honzajavorek/markdown-del-ins) ([PyPI](https://pypi.org/project/markdown-del-ins/)) Add support for `<del>` and `<ins>` tags
 * [markdown-emdash](https://github.com/czue/markdown-emdash) ([PyPI](https://pypi.python.org/pypi/markdown-emdash/)) Replace all triple dashes (`---`) with em-dashes (`&mdash;`)
-* [PyEmbed](http://pyembed.github.io/usage/markdown/) ([PyPI](http://pypi.python.org/pypi/pyembed-markdown)) Simple content embedding using oEmbed.
+* <s>[PyEmbed](http://pyembed.github.io/usage/markdown/) ([PyPI](http://pypi.python.org/pypi/pyembed-markdown)) Simple content embedding using oEmbed.</s> Archived, currently non-functional.
 * [python-markdown-qrcode](https://github.com/airtonix/python-markdown-qrcode) encodes strings between `[-[` and `]-]` as QR codes and embeds those.
 * [semanticwikilinks](https://github.com/aleray/mdx_semanticwikilinks) ([PyPI](http://pypi.python.org/pypi/mdx_semanticwikilinks)) Add support for semantic (wiki)links (RDFa).
 * [mdx_wikilink_plus](https://github.com/neurobin/mdx_wikilink_plus) ([PyPI](https://pypi.org/project/mdx-wikilink-plus/)) Converts wikilinks (`[[wikilink]]`) to relative links. Absolute links are kept as is (with an automatic label made from the file path part in the URL if label is not given explicitly)
