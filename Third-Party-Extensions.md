@@ -99,6 +99,7 @@ __If you write an extension, please add it to this list.__
 * [LeidenMark](https://github.com/andredelft/leidenmark) ([PyPI](https://pypi.org/project/leidenmark)): for converting [Leiden+ epigraphic text](http://papyri.info/docs/leiden_plus) to TEI Epidoc XML.
 * [ToTEI](https://github.com/andredelft/dh-utils) ([PyPI](https://pypi.org/project/dh-utils)): Convert generic markdown snippets to TEI XML (consists of a single postprocessor that transforms the HTML output).
 * [mdx_breakless_lists](https://github.com/adamb70/mdx-breakless-lists) ([PyPI](https://pypi.org/project/mdx-breakless-lists/)): Allow lists to be rendered directly below paragraphs without a line break.
+* [citeurl](https://github.com/raindrum/citeurl) ([PyPI](https://pypi.org/project/citeurl/)): An extensible framework to detect legal citations and insert relevant hyperlinks.
 
 
 ## Bundles
