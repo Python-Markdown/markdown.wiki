@@ -97,7 +97,7 @@ __If you write an extension, please add it to this list.__
 * [CustomBlocks](https://github.com/vokimon/markdown-customblocks) ([PyPI](https://pypi.org/project/markdown-customblocks)) :
   A common markup for parametrizable and nestable components that can be extended by defining a Python function. Includes examples for div container, admonition, figure, linkcard, youtube, vimeo, twitter, goteo and verkami.
 * [LeidenMark](https://github.com/andredelft/leidenmark) ([PyPI](https://pypi.org/project/leidenmark)): for converting [Leiden+ epigraphic text](http://papyri.info/docs/leiden_plus) to TEI Epidoc XML.
-* [ToTEI](https://github.com/andredelft/dh-utils) ([PyPI](https://pypi.org/project/dh-utils)): Convert generic markdown snippets to TEI XML (consists of a single postprocessor that transforms the HTML output).
+* [ToTEI](https://github.com/andredelft/dh-utils#convert-markdown-to-tei) ([PyPI](https://pypi.org/project/dh-utils)): Convert generic markdown snippets to TEI XML (consists of a single postprocessor that transforms the HTML output).
 * [mdx_breakless_lists](https://github.com/adamb70/mdx-breakless-lists) ([PyPI](https://pypi.org/project/mdx-breakless-lists/)): Allow lists to be rendered directly below paragraphs without a line break.
 * [citeurl](https://github.com/raindrum/citeurl) ([PyPI](https://pypi.org/project/citeurl/)): An extensible framework to detect legal citations and insert relevant hyperlinks.
 
