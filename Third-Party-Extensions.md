@@ -65,6 +65,7 @@ __If you write an extension, please add it to this list.__
 * [markdown_link_attr_modifier](https://github.com/Phuker/markdown_link_attr_modifier) Modify attributes of all generated `<a>` link tags. Add `target="_blank"` or any other custom attributes. Python-Markdown 3.x supported.
 * [python-markdown-yaml-meta-data](http://github.com/teoric/python-markdown-yaml-meta-data) Use YAML meta data, like pandoc
 * [python-markdown-full-yaml-metadata](https://github.com/sivakov512/python-markdown-full-yaml-metadata) Use YAML meta data with all YAML features
+* [markdown-graphviz-svg](https://github.com/Tanami/markdown-graphviz-svg) Renders `{% dot ...`-style Graphviz code blocks as inline SVGs
 * [plantuml-markdown](https://github.com/mikitex70/plantuml-markdown) Adds the possibility to integrate [PlantUML diagrams](http://plantuml.sourceforge.net)
 * [Markdown-Include](https://github.com/cmacmackin/markdown-include) 
 ([PyPI](https://pypi.python.org/pypi/markdown-include)) Provides syntax which will include the contents of other files 
