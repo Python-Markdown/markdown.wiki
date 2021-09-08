@@ -102,6 +102,7 @@ __If you write an extension, please add it to this list.__
 * [mdx_breakless_lists](https://github.com/adamb70/mdx-breakless-lists) ([PyPI](https://pypi.org/project/mdx-breakless-lists/)): Allow lists to be rendered directly below paragraphs without a line break.
 * [citeurl](https://github.com/raindrum/citeurl) ([PyPI](https://pypi.org/project/citeurl/)): An extensible framework to detect legal citations and insert relevant hyperlinks.
 * [md-mermaid](https://github.com/oruelle/md_mermaid) ([PyPI](https://pypi.org/project/md-mermaid/)): mermaid extension to add support for [mermaid graph](https://mermaid-js.github.io/) inside markdown file (Flowchart, Sequence diagram, Class Diagram, State Diagram, Entity Relationship Diagram, User Journey, Gantt, Pie Chart, Requirement Diagram)
+* [citeproc-markdown](https://github.com/andredelft/citeproc-markdown) ([PyPI](https://pypi.org/project/citeproc-markdown/)): A citeproc extension to render bibliographies.
 
 ## Bundles
 * [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) ([PyPI](https://pypi.python.org/pypi/pymdown-extensions)): A collection of Python Markdown extensions.  Mix and match what you like.
