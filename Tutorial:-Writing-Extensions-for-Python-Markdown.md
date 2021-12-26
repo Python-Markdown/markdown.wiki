@@ -1,0 +1,1 @@
+[newspaper](https://towardsdatascience.com/scrape-and-summarize-news-articles-in-5-lines-of-python-code-175f0e5c7dfc)
