@@ -3,6 +3,7 @@ These extensions have been developed by various people who have made them availa
 __If you write an extension, please add it to this list.__
 
 ## Math / LaTeX
+* [md4mathjax](https://github.com/a358003542/md4mathjax) Add mathjax.js support the markdown output, In a very simple straight way.
 * [mdx_math](https://gist.github.com/1886026) Creates, saves and embeds images from LaTeX code in `<math></math>` tags.
 * [Markdown-LaTeX](https://github.com/justinvh/Markdown-LaTeX) Adds inline LaTeX support without the need for external images.
 * [Markdown-KaTeX](https://gitlab.com/mbarkhau/markdown-katex) Adds support for [KaTeX](https://katex.org) using [Gitlab style syntax](https://gitlab.com/snippets/1857641).
