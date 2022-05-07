@@ -39,6 +39,8 @@ __If you write an extension, please add it to this list.__
 * [ocxsect](https://github.com/philbarker/ocxsect) ([PyPI](https://pypi.org/project/ocxsect/)) Adds semantic HTML5 sectioning elements into the generated html, e.g. `~~S section 1~~` becomes `<section id="section1">`.
 * [prependnewline](https://gitlab.com/ayblaq/prependnewline) ([PyPI](https://pypi.org/project/prependnewline)) Prepends new line to all lists that exists in the markdown document.
 * [mdx_gh_links](https://github.com/Python-Markdown/github-links) Adds support for shorthand links to GitHub users (`@mention`) , repositories, issues (`#123`) and commits.
+* [pm_attr_list](https://github.com/paulmelis/pm_attr_list) An alternative to the built-in `attr_list` to allow setting attributes on
+implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
 
 ## URL conversion
 * [markdown-urlize](http://github.com/r0wb0t/markdown-urlize) Liberal url-to-link conversion
