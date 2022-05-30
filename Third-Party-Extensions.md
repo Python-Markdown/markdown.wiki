@@ -46,6 +46,7 @@ implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
 * [markdown-urlize](http://github.com/r0wb0t/markdown-urlize) Liberal url-to-link conversion
 * [Mdx Linkify](https://github.com/daGrevis/mdx_linkify) Converts links to HTML anchors using Bleach instead of regexes,
 * [markdown-urlify](https://github.com/selcuk/markdown-urlify) Extension that turns URLs in the text to clickable links
+* [markdown-md2html_links](https://github.com/ricmua/markdown-md2html_links): Replaces ``.md`` file extensions with ``.html`` extensions in links. Useful for trees of Markdown documents with internal links ([Issue 1094](https://github.com/Python-Markdown/markdown/issues/1094)).
 
 ## Generic / Structure
 * figures/captions
