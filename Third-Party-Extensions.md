@@ -21,7 +21,7 @@ __If you write an extension, please add it to this list.__
 * [KBD Extension](https://github.com/RickTalken/kbdextension) ([PyPI](https://pypi.org/project/kbdextension)) Adds support for the `<kbd>` tag.
 * [markdown-del-ins](https://github.com/honzajavorek/markdown-del-ins) ([PyPI](https://pypi.org/project/markdown-del-ins/)) Add support for `<del>` and `<ins>` tags
 * [markdown-emdash](https://github.com/czue/markdown-emdash) ([PyPI](https://pypi.python.org/pypi/markdown-emdash/)) Replace all triple dashes (`---`) with em-dashes (`&mdash;`)
-* <s>[PyEmbed](http://pyembed.github.io/usage/markdown/) ([PyPI](http://pypi.python.org/pypi/pyembed-markdown)) Simple content embedding using oEmbed.</s> Archived, currently non-functional.
+* <s>[PyEmbed](http://pyembed.github.io/usage/markdown/) ([PyPI](http://pypi.python.org/pypi/pyembed-markdown)) Simple content embedding using oEmbed.</s> Archived, currently non-functional. Not compatible with Python-Markdown 3.4.
 * [python-markdown-qrcode](https://github.com/airtonix/python-markdown-qrcode) encodes strings between `[-[` and `]-]` as QR codes and embeds those.
 * [semanticwikilinks](https://github.com/aleray/mdx_semanticwikilinks) ([PyPI](http://pypi.python.org/pypi/mdx_semanticwikilinks)) Add support for semantic (wiki)links (RDFa).
 * [mdx_wikilink_plus](https://github.com/neurobin/mdx_wikilink_plus) ([PyPI](https://pypi.org/project/mdx-wikilink-plus/)) Converts wikilinks (`[[wikilink]]`) to relative links. Absolute links are kept as is (with an automatic label made from the file path part in the URL if label is not given explicitly)
@@ -60,8 +60,8 @@ implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
 * [smartypants](https://bitbucket.org/jeunice/mdx_smartypants) Typographic Characters etc.
 * [markdown-typografix](http://code.google.com/p/markdown-typografix/)  Typographic Characters etc.
 * [mdx_titlecase](https://github.com/kdeldycke/mdx_titlecase) Apply proper casing to all titles.
-* [markdown-downheader](http://code.google.com/p/markdown-downheader/)
-* [mdx_downheader](https://github.com/cprieto/mdx_downheader) [(PyPI)](https://pypi.python.org/pypi/markdown-downheader) Downgrade HTML headers, for example, transforms h1 headers to h2
+* ~~[markdown-downheader](http://code.google.com/p/markdown-downheader/)~~ Not compatible with Python-Markdown 3.4
+* ~~[mdx_downheader](https://github.com/cprieto/mdx_downheader) [(PyPI)](https://pypi.python.org/pypi/markdown-downheader) Downgrade HTML headers, for example, transforms h1 headers to h2~~ Not compatible with Python-Markdown 3.4
 * [outline](https://github.com/aleray/mdx_outline) ([PyPI](http://pypi.python.org/pypi/mdx_outline)) Wrap Document in `<section>` tags based on a hierarchy of header tags.
 * [xhtml_wrap](https://bitbucket.org/paulprovost/xhtml_wrap)
 * [RSS](https://gist.github.com/waylan/4773365) (previous shipped with Python-Markdown before version 3.0)
@@ -84,7 +84,7 @@ implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
 * [pinyin_markdown](https://github.com/bcaller/pinyin_markdown)
 ([PyPI](https://pypi.python.org/pypi/pinyin_markdown/0.8.1)) Type Chinese pinyin with tone numbers (pin1yin1), and have them converted to beautiful accented pīnyīn.
 * [markdown-i18n](https://github.com/gisce/markdown-i18n) i18n extension for Python Markdown
-* [markdown-blockdiag](https://github.com/gisce/markdown-blockdiag) [Blockdiag](http://blockdiag.com/en/blockdiag/index.html) extension for Python Markdown
+* ~~[markdown-blockdiag](https://github.com/gisce/markdown-blockdiag) [Blockdiag](http://blockdiag.com/en/blockdiag/index.html) extension for Python Markdown~~ Not compatible with Python-Markdown 3.4
 * [markdown-aafigure](https://github.com/mbarkhau/markdown-aafigure) [aafigure](https://aafigure.readthedocs.io/en/latest/) extension for Python Markdown
 * [markdown-svgbob](https://github.com/mbarkhau/markdown-svgbob) [svgbob](https://github.com/ivanceras/svgbob) extension for Python Markdown
 * [doctor_leipzig](https://github.com/parryc/doctor_leipzig) ([PyPI](https://pypi.python.org/pypi?name=doctor_leipzig&version=1.1&:action=display)) extension for adding Leipzig/interlinear glosses
