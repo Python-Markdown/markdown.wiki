@@ -100,8 +100,8 @@ implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
   Allows arbitrary scripts to modify input files. Especially useful for MkDocs.
 * [mdform](https://github.com/hgrecco/mdform)
   Transform a markdown document into a Jinja2 Template and WTForm class.
-* [CustomBlocks](https://github.com/vokimon/markdown-customblocks) ([PyPI](https://pypi.org/project/markdown-customblocks)) :
-  A common markup for parametrizable and nestable components that can be extended by defining a Python function. Includes examples for div container, admonition, figure, linkcard, youtube, vimeo, twitter, goteo and verkami.
+* [CustomBlocks](https://vokimon.github.io/markdown-customblocks) ([PyPI](https://pypi.org/project/markdown-customblocks)) :
+  A common markup for parametrizable and nestable components that can be extended by defining a Python function. Includes examples for div container, admonition, figure, map, linkcard, youtube, vimeo, twitter, facebook, instagram, goteo and verkami.
 * [LeidenMark](https://github.com/andredelft/leidenmark) ([PyPI](https://pypi.org/project/leidenmark)): for converting [Leiden+ epigraphic text](http://papyri.info/docs/leiden_plus) to TEI Epidoc XML.
 * [ToTEI](https://github.com/andredelft/dh-utils#convert-markdown-to-tei) ([PyPI](https://pypi.org/project/dh-utils)): Convert generic markdown snippets to TEI XML (consists of a single postprocessor that transforms the HTML output).
 * [mdx_breakless_lists](https://github.com/adamb70/mdx-breakless-lists) ([PyPI](https://pypi.org/project/mdx-breakless-lists/)): Allow lists to be rendered directly below paragraphs without a line break.
