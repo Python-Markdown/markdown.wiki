@@ -41,6 +41,7 @@ __If you write an extension, please add it to this list.__
 * [mdx_gh_links](https://github.com/Python-Markdown/github-links) Adds support for shorthand links to GitHub users (`@mention`) , repositories, issues (`#123`) and commits.
 * [pm_attr_list](https://github.com/paulmelis/pm_attr_list) An alternative to the built-in `attr_list` to allow setting attributes on
 implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
+* [addcode](https://github.com/letchap/markdown-addcode) A Python Markdown extension to add code from an existing code file into a blockcode
 
 ## URL conversion
 * [markdown-urlize](http://github.com/r0wb0t/markdown-urlize) Liberal url-to-link conversion
