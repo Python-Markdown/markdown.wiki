@@ -32,6 +32,7 @@ __If you write an extension, please add it to this list.__
 * [Markdown-Bugzilla-Extension](https://github.com/atodorov/Markdown-Bugzilla-Extension) Adds shortcut links to bugs in Bugzilla using `[bz#123]` or `[rhbz#456]`
 * [MarkdownBlankLine](https://github.com/ribalba/markdown.blankline) ([PyPI](https://pypi.python.org/pypi/MarkdownBlankLine/)) A markdown extension that enables you to add blank lines
 * [MarkdownHighlight](https://github.com/ribalba/markdown.highlight) ([PyPI](https://pypi.python.org/pypi/MarkdownHighlight/)) Use "???something???" to create `<mark>something</mark>`
+* [markdown_mark](https://github.com/alberic89/markdown_mark) ([PyPI](https://pypi.org/project/markdown-mark/)) Use "==text==" or "???text???" to create `<mark>text</mark>`
 * [markdown-tweetable](https://github.com/max-arnold/markdown-tweetable) ([PyPI](https://pypi.python.org/pypi/markdown-tweetable/)) Embed tweetable quotes into your blog posts
 * [mdx_unimoji](https://github.com/kernc/mdx_unimoji) replaces common text smileys (like `;)`) with their Unicode emoji emoticons () that on some platforms automagically render in nice colors (:wink:; provided a suitable font is available).
 * [markdown-magic](https://github.com/RadhikaG/markdown-magic) ([PyPI](https://pypi.python.org/pypi/markdown-magic)) Autocreates memes and finds the best-fitting gifs for your posts using Markdown.
