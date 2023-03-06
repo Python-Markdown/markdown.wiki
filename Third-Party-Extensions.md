@@ -17,6 +17,7 @@ __If you write an extension, please add it to this list.__
 * [Icons](https://github.com/MadLittleMods/markdown-icons) Easily display icon fonts in markdown: `&icon-html5;`
 * [Superscript](https://github.com/jambonrose/markdown_superscript_extension) ([PyPI](https://pypi.python.org/pypi/MarkdownSuperscript)) Superscripts text between `^` symbols
 * [Subscript](https://github.com/jambonrose/markdown_subscript_extension) ([PyPI](https://pypi.python.org/pypi/MarkdownSubscript)) Subscripts text between `~` symbols
+* [markdown_sub_sup](https://github.com/alberic89/markdown_sub_sup) ([PyPI](https://pypi.org/project/markdown-sub-sup/)) as superscript and subscript, but compatible with the 3.4 version of python markdown.
 * [cite](https://github.com/aleray/mdx_cite) ([PyPI](http://pypi.python.org/pypi/mdx_cite)) Adds support for the `<cite>` tag.
 * [KBD Extension](https://github.com/RickTalken/kbdextension) ([PyPI](https://pypi.org/project/kbdextension)) Adds support for the `<kbd>` tag.
 * [markdown-del-ins](https://github.com/honzajavorek/markdown-del-ins) ([PyPI](https://pypi.org/project/markdown-del-ins/)) Add support for `<del>` and `<ins>` tags
