@@ -44,6 +44,7 @@ __If you write an extension, please add it to this list.__
 * [pm_attr_list](https://github.com/paulmelis/pm_attr_list) An alternative to the built-in `attr_list` to allow setting attributes on
 implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
 * [addcode](https://github.com/letchap/markdown-addcode) A Python Markdown extension to add code from an existing code file into a blockcode
+* [Bootstrap4Markdown](https://github.com/waylan/bootstrap4markdown.py) A Python-Markdown extension which provides a simple syntax for including Bootstrap objects within a Markdown document.
 
 ## URL conversion
 * [markdown-urlize](http://github.com/r0wb0t/markdown-urlize) Liberal url-to-link conversion
