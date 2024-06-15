@@ -11,7 +11,7 @@ __If you write an extension, please add it to this list.__
 * [asciimathml](http://github.com/favalex/python-asciimathml) Converts AsciiMathML in markdown to presentational MathML in the HTML output.
 * [python-markdown-math](https://github.com/mitya57/python-markdown-math) ([PyPI](https://pypi.python.org/pypi/python-markdown-math)) The standalone math extension from PyMarkups library, using MathJax.
 * [markdown-simplechem](https://github.com/dmishin/markdown-simplechem) Smart formatter for chemical equations, eliminating need for special markup in most cases. Automatically detects when number is subscript or not.
-* [L2M4M](https://gitlab.com/parcifal/l2m4m) [PyPI](https://pypi.org/project/L2M4M/) Extends Markdown to convert LaTeX math expressions to MathML for seamless mathematical notation rendering.
+* [L2M4M](https://gitlab.com/parcifal/l2m4m) ([PyPI](https://pypi.org/project/L2M4M/)) Extends Markdown to convert LaTeX math expressions to MathML for seamless mathematical notation rendering.
 
 ## Additional Tags
 * [DjangoStaticTag](https://bitbucket.org/melvinkcx/markdown-extension-django-static-image) Convert image tag source to {% 'static' <your_source> %} 
