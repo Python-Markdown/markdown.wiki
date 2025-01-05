@@ -31,6 +31,7 @@ __If you write an extension, please add it to this list.__
 * [mdx_wikilink_plus](https://github.com/neurobin/mdx_wikilink_plus) ([PyPI](https://pypi.org/project/mdx-wikilink-plus/)) Converts wikilinks (`[[wikilink]]`) to relative links. Absolute links are kept as is (with an automatic label made from the file path part in the URL if label is not given explicitly)
 * [semanticdata](https://github.com/aleray/mdx_semanticdata) ([PyPI](http://pypi.python.org/pypi/mdx_semanticdata)) Add support for semantic data (RDFa).
 * [Grid Tables](https://github.com/smartboyathome/Markdown-GridTables/) Adds grid table support (as seen in reStructuredText) to Markdown.
+  * [Markdown Grid Tables](https://gitlab.com/WillDaSilva/markdown_grid_tables) ([PyPI](https://pypi.org/project/markdown-grid-tables/0.4.0/)) A fork of the above one, under maintenance.
 * [mkdcomments](https://github.com/ryneeverett/python-markdown-comments) Removes triple-dashed html comments (`<!---comment-->`) in preprocessing.
 * [checklist](https://github.com/FND/markdown-checklist) Adds GitHub-style task lists with checkboxes
 * [Markdown-Bugzilla-Extension](https://github.com/atodorov/Markdown-Bugzilla-Extension) Adds shortcut links to bugs in Bugzilla using `[bz#123]` or `[rhbz#456]`
