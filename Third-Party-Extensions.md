@@ -121,6 +121,7 @@ implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
 * [citeproc-markdown](https://github.com/andredelft/citeproc-markdown) ([PyPI](https://pypi.org/project/citeproc-markdown/)): A citeproc extension to render bibliographies.
 * [plain-text](https://github.com/kostyachum/python-markdown-plain-text): Plain text serializer
 * [mdx_tableau](https://github.com/pragdave/mdx_tableau): Table markup with row and column spans, per-cell formatting, optional or multiple headers, ….
+* [markdown-kroki](https://github.com/hkato/markdown-kroki) ([PyPI](https://pypi.org/project/markdown-kroki/)): Adds support for various diagrams (PlantUML, Mermaid, etc.) using the [Kroki](https://kroki.io/) server.
 
 ## Bundles
 * [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) ([PyPI](https://pypi.python.org/pypi/pymdown-extensions)): A collection of Python Markdown extensions.  Mix and match what you like.
