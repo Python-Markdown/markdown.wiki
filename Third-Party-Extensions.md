@@ -52,7 +52,7 @@ implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
 * [addcode](https://github.com/letchap/markdown-addcode) A Python Markdown extension to add code from an existing code file into a blockcode
 * [Bootstrap4Markdown](https://github.com/waylan/bootstrap4markdown.py) A Python-Markdown extension which provides a simple syntax for including Bootstrap objects within a Markdown document.
 * [markdown-gfm-admonition](https://github.com/dahlia/markdown-gfm-admonition) ([PyPI](https://pypi.org/project/markdown-gfm-admonition/)) Enables the [admonition syntax of GFM](https://github.com/orgs/community/discussions/16925)
-* [markdown-underline](https://github.com/becksta-dev/markdown-underline) ([PyPI](https://pypi.org/project/markdown-underline/)) enables underlined text using a ++some underlined text++ syntax.
+* [markdown-underline](https://github.com/becksta-dev/markdown-underline) ([PyPI](https://pypi.org/project/markdown-underline/)) use ++text++ syntax to get underline text (`<u>text</u>`)
 
 ## URL conversion
 * [markdown-urlize](http://github.com/r0wb0t/markdown-urlize) Liberal url-to-link conversion
