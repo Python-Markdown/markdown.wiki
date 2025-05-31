@@ -124,6 +124,7 @@ implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
 * [mdx_tableau](https://github.com/pragdave/mdx_tableau): Table markup with row and column spans, per-cell formatting, optional or multiple headers, ….
 * [markdown-kroki](https://github.com/hkato/markdown-kroki) ([PyPI](https://pypi.org/project/markdown-kroki/)): Adds support for various diagrams (PlantUML, Mermaid, etc.) using the [Kroki](https://kroki.io/) server.
 * [markdown-mermaid-cli](https://github.com/hkato/markdown-mermaid-cli) ([PyPI](https://pypi.org/project/markdown-mermaid-cli/)): Adds support for Mermaid diagrams using [Mermaid-CLI](https://github.com/mermaid-js/mermaid-cli).
+* [markdown-hide-code](https://github.com/staadecker/markdown-hide-code) ([PyPi](https://pypi.org/project/markdown-hide-code/)): Hide code blocks marked with `hide` from markdown output. Useful for including tests directly in your documentation. Compatible with `mkdocs`.
 
 ## Bundles
 * [PyMdown Extensions](https://github.com/facelessuser/pymdown-extensions) ([PyPI](https://pypi.python.org/pypi/pymdown-extensions)): A collection of Python Markdown extensions.  Mix and match what you like.
