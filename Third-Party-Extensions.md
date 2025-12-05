@@ -69,7 +69,7 @@ implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
   * [figureAltCaption](https://github.com/jdittrich/figureAltCaption) – Generates a Figure Caption for each Image which stands alone in a paragraph based on its alt-Text – like [pandoc’s handling of images/figures](http://pandoc.org/README.html#extension-implicit_figures)
   * [yafg](https://git.sr.ht/~ferruck/yafg) ([PyPI](https://pypi.org/project/yafg/)) – Generates a `<figure>` with a `<figcaption>` originating from the image's `title` attribute.
   * [markdown-image-titles](https://github.com/wilhelmer/markdown-image-titles) – Adds titles to Markdown images. The title text is taken from the alt text of the image.
-  * [iSVG](https://gitlab.com/parcifal/isvg) - Enables inline embedding of local SVG files directly into rendered HTML.
+  * [iSVG](https://gitlab.com/parcifal/isvg) ([PyPI](https://pypi.org/project/iSVG/)) - Enables inline embedding of local SVG files directly into rendered HTML.
 * spans
   * [markdown-span-attr](https://github.com/frammenti/markdown-span-attr) ([PyPI](https://pypi.org/project/markdown-span-attr/)) Add spans with attributes `[content]{.class}`
   * [custom-span-class](https://github.com/exaroth/mdx_custom_span_class) ([Updated version](https://github.com/wilhelmer/mdx_custom_span_class))- easily wrap text with `<span>` containing custom class.
