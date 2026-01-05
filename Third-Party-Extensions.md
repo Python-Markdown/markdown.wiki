@@ -104,6 +104,7 @@ implied elements, such as lists (`<ol>`, `<ul>`, `<dl>`) and tables (`<table>`).
 * [markdown-aafigure](https://github.com/mbarkhau/markdown-aafigure) [aafigure](https://aafigure.readthedocs.io/en/latest/) extension for Python Markdown
 * [markdown-svgbob](https://github.com/mbarkhau/markdown-svgbob) [svgbob](https://github.com/ivanceras/svgbob) extension for Python Markdown
 * [doctor_leipzig](https://github.com/parryc/doctor_leipzig) ([PyPI](https://pypi.python.org/pypi?name=doctor_leipzig&version=1.1&:action=display)) extension for adding Leipzig/interlinear glosses
+* [mdx_better_lists](https://github.com/JimmyOei/mdx_better_lists) ([PyPI](https://pypi.org/project/mdx-better-lists/)) provides more intuitive list behavior and control over list-rendering.
 * [mdx_truly_sane_lists](https://github.com/radude/mdx_truly_sane_lists) ([PyPI](https://pypi.python.org/pypi/mdx-truly-sane-lists)) makes lists truly sane. Custom indents for nested lists and fix for messy linebreaks and paragraphs between lists.
 * [markdown-headdown](https://github.com/SaschaCowley/Markdown-Headdown) ([PyPI](https://pypi.org/project/markdown-headdown)) Demote headings by a customisable number of levels.
 * [markdown-cjk-spacing](https://github.com/EloiseSeverin/markdown_cjk_spacing)
