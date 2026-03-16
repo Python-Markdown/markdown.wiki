@@ -7,6 +7,7 @@ __If you write an extension, please add it to this list.__
 * [mdx_math](https://gist.github.com/1886026) Creates, saves and embeds images from LaTeX code in `<math></math>` tags.
 * [Markdown-LaTeX](https://github.com/justinvh/Markdown-LaTeX) Adds inline LaTeX support without the need for external images.
 * [Markdown-KaTeX](https://gitlab.com/mbarkhau/markdown-katex) Adds support for [KaTeX](https://katex.org) using [Gitlab style syntax](https://gitlab.com/snippets/1857641).
+* [markdown-katex-rs](https://github.com/InCogNiTo124/markdown-katex-rs) Rust reimplementation of Markdown-KaTeX
 * <s>[markdown2latex](https://github.com/senft/Scribber/blob/master/mdx_latex.py)</s> ([PyPI](https://pypi.python.org/pypi/markdown2latex/1.2)) Selects LaTeX instead of HTML as output format.
 * [asciimathml](http://github.com/favalex/python-asciimathml) Converts AsciiMathML in markdown to presentational MathML in the HTML output.
 * [python-markdown-math](https://github.com/mitya57/python-markdown-math) ([PyPI](https://pypi.python.org/pypi/python-markdown-math)) The standalone math extension from PyMarkups library, using MathJax.
