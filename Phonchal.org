@@ -1,5 +1,0 @@
-[text](url)_
-<img width="720" height="940" alt="ReceiveMoney_QR_2026-02-06_05 47 16" src="https://github.com/user-attachments/assets/de2e3360-bb59-438f-82e8-edcc049d4b8e" />
-<img width="73" height="73" alt="contact70x70" src="https://github.com/user-attachments/assets/a3e7b4d8-756a-487e-badb-b4292eec035b" />
-<img width="965" height="965" alt="logo" src="https://github.com/user-attachments/assets/2d55ec92-e86d-4290-b254-bc3b633aff7b" />
-_
